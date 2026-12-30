@@ -77,7 +77,7 @@ The movement toward platform cooperativism in financial services, toward credit 
 
 I don't have a name for what comes after Game B. Naming it too early would reproduce the framer problem — would invite the people currently most comfortable naming things to name the next thing before the people whose knowledge is most needed have been in the room long enough to influence the design.
 
-What I can say: it is already being practiced in the margins. It looks like a mutual aid network in the Bronx after a climate emergency. It looks like a cooperative grocery in a food desert. It looks like an indigenous land back movement that is also a sophisticated experiment in commons governance. It looks like a gift economy practitioner in Richmond, Virginia, figuring out how to pay rent while practicing what they believe. It looks like a lot of things that don't have logos.
+What I can say: it is already being practiced in the margins. It looks like a mutual aid network in the Bronx after a climate emergency. It looks like a cooperative grocery in a food desert. It looks like an indigenous land back movement that is also a sophisticated experiment in commons governance. It looks like a gift economy practitioner in Washington, DC, figuring out how to pay rent while practicing what they believe. It looks like a lot of things that don't have logos.
 
 The practice precedes the theory. It always does. The theory's job is to make what is already working visible enough to spread. That is what I am trying to do with this series. I'm still figuring out if I'm doing it right.
 
