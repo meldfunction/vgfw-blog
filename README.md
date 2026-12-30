@@ -1,3 +1,5 @@
+**Created:** 28 February 2026 · **Last edited:** 28 April 2026
+
 # VGWFW Blog
 A collection of articles and essays on various topics.
 
